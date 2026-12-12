@@ -38,6 +38,8 @@ function dp_pages_definition() {
 			'seo' => array( 'Nos projets – Dave Procode', 'En plus de nos services, nous lançons nos propres projets digitaux, comme Bricolibe.' ) ),
 		array( 'slug' => 'bricolibe', 'parent' => 'nos-projets', 'title' => 'Bricolibe', 'mode' => 'create',
 			'seo' => array( 'Bricolibe – Trouvez un artisan qualifié à Dakar, au juste prix', 'Électricité, plomberie et autres travaux : des artisans vérifiés, aux tarifs fixés avant l\'intervention.' ) ),
+		array( 'slug' => 'cademylab-gestion-scolaire', 'parent' => 'nos-projets', 'title' => 'CademyLab', 'mode' => 'create',
+			'seo' => array( 'Gestion scolaire au Sénégal : le logiciel CademyLab', 'CademyLab, la plateforme de gestion scolaire de Dave Procode : notes, bulletins, présences, Mobile Money et accès USSD sans internet.' ) ),
 		array( 'slug' => 'ventures', 'title' => 'Ventures', 'mode' => 'create',
 			'seo' => array( 'Ventures – Co-créez votre projet digital avec Dave Procode', 'Vous avez le marché, nous avons la technologie : co-création, partenariat à la commission ou investissement.' ) ),
 		array( 'slug' => 'a-propos', 'title' => 'Qui sommes-nous', 'mode' => 'replace',
@@ -197,6 +199,8 @@ function dp_photos() {
 		'blog-logo'    => 'Exemple de logo',
 		'blog-palette' => 'Exemple de palette de couleurs',
 		'case-site'    => 'Page d\'accueil du site Dave Procode',
+		'cademylab-visuel' => 'Plateforme de gestion scolaire CademyLab',
+		'cademylab-ussd'   => 'Menu USSD CademyLab sur un téléphone',
 		// Photos libres de droits (Pexels, licence gratuite pour usage commercial).
 		'px-dev-femmes' => 'Deux développeuses travaillant sur un ordinateur portable',
 		'px-dev-mains'  => 'Développeuse codant sur un ordinateur portable',
@@ -562,6 +566,9 @@ function dp_build_menu( $ids, $blog_id ) {
 	if ( empty( $ids['bricolibe'] ) ) {
 		$ids['bricolibe'] = $page( 'nos-projets/bricolibe' );
 	}
+	if ( empty( $ids['cademylab'] ) ) {
+		$ids['cademylab'] = $page( 'nos-projets/cademylab-gestion-scolaire' );
+	}
 
 	$srv = $add( 'Services', $ids['services'] );
 	$services = array(
@@ -586,6 +593,9 @@ function dp_build_menu( $ids, $blog_id ) {
 
 	$prj = $add( 'Nos projets', $ids['nos-projets'] );
 	$add( 'Bricolibe', $ids['bricolibe'], '', $prj );
+	if ( $ids['cademylab'] ) {
+		$add( 'CademyLab', $ids['cademylab'], '', $prj );
+	}
 
 	$grp = $add( 'Le Groupe', $ids['a-propos'] );
 	$add( 'Qui sommes-nous', $ids['a-propos'], '', $grp );

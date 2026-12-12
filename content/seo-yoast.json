@@ -1,5 +1,5 @@
 {
- "version": "2026-11-24",
+ "version": "2026-12-12",
  "pages": [
   {
    "name": "Accueil",
@@ -697,7 +697,7 @@
    "type": "page",
    "kw": "nos projets",
    "title": "Nos projets : des solutions digitales nées à Dakar",
-   "desc": "Nos projets : Bricolibe et les solutions digitales que Dave Procode conçoit et lance à Dakar pour répondre aux besoins du terrain.",
+   "desc": "Nos projets : Bricolibe, CademyLab et les solutions digitales que Dave Procode conçoit et lance à Dakar pour le terrain.",
    "edits": [
     {
      "type": "after",
@@ -757,6 +757,17 @@
      "new": "Les tarifs sont définis avec nos partenaires selon le type de travaux. Vous connaissez le prix avant l'intervention."
     }
    ]
+  },
+  {
+   "name": "CademyLab",
+   "paths": [
+    "nos-projets/cademylab-gestion-scolaire"
+   ],
+   "type": "page",
+   "kw": "gestion scolaire",
+   "title": "Gestion scolaire au Sénégal : le logiciel CademyLab",
+   "desc": "CademyLab, la plateforme de gestion scolaire de Dave Procode : notes, bulletins, présences, Mobile Money et accès USSD sans internet.",
+   "edits": []
   },
   {
    "name": "Ventures",
