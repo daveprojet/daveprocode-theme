@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'DP_VERSION', '1.4.7' );
+define( 'DP_VERSION', '1.4.8' );
 define( 'DP_DIR', get_stylesheet_directory() );
 define( 'DP_URI', get_stylesheet_directory_uri() );
 

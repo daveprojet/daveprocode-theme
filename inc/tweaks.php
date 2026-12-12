@@ -77,3 +77,32 @@ add_action( 'template_redirect', function () {
 		exit;
 	}
 } );
+
+/*
+ * Pages construites avec les sections du thème (classe « dp-hero ») :
+ * pleine largeur, sans titre ni marges Kadence, même si la page a été créée
+ * à la main (code collé). Un réglage choisi dans le panneau Kadence reste prioritaire.
+ */
+add_filter( 'get_post_metadata', function ( $value, $object_id, $meta_key, $single ) {
+	static $defaults = array(
+		'_kad_post_title'            => 'hide',
+		'_kad_post_layout'           => 'fullwidth',
+		'_kad_post_content_style'    => 'unboxed',
+		'_kad_post_vertical_padding' => 'hide',
+	);
+	static $busy = false;
+	if ( $busy || null !== $value || ! isset( $defaults[ $meta_key ] ) ) {
+		return $value;
+	}
+	$post = get_post( $object_id );
+	if ( ! $post || 'page' !== $post->post_type || false === strpos( $post->post_content, 'dp-hero' ) ) {
+		return $value;
+	}
+	$busy  = true;
+	$saved = get_post_meta( $object_id, $meta_key, true );
+	$busy  = false;
+	if ( '' !== $saved && 'default' !== $saved ) {
+		return $value;
+	}
+	return array( $defaults[ $meta_key ] );
+}, 10, 4 );
