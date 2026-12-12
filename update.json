@@ -1,8 +1,8 @@
 {
-  "version": "1.4.7",
-  "package": "https://github.com/daveprojet/daveprocode-theme/archive/refs/heads/version-1.4.7.zip",
-  "url": "https://github.com/daveprojet/daveprocode-theme/tree/version-1.4.7",
+  "version": "1.4.8",
+  "package": "https://github.com/daveprojet/daveprocode-theme/archive/refs/heads/version-1.4.8.zip",
+  "url": "https://github.com/daveprojet/daveprocode-theme/tree/version-1.4.8",
   "requires": "6.6",
   "requires_php": "7.4",
-  "notes": "Page CademyLab, page Nos projets mise à jour, réalisation CademyLab, nouvelles icônes"
+  "notes": "Pleine largeur automatique pour les pages collées, icônes CademyLab"
 }
